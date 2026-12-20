@@ -7,6 +7,8 @@ Free AI tools for learning and making things. Each tool runs in **your own Googl
 免費 AI 學習工具，在你自己的 Google Colab 執行，我們不會收到你的檔案。<br>
 免费 AI 学习工具，在你自己的 Google Colab 运行，我们不会收到你的文件。
 
+See both tools with videos: [English](https://www.anergyacademy.com/en/toolkit/) · [繁體中文](https://www.anergyacademy.com/toolkit/) · [简体中文](https://www.anergyacademy.com/zh-cn/toolkit/)
+
 ## Video to 3D motion · 影片轉 3D 動作 · 视频转 3D 动作
 
 Turn a short video of one person into a moving 3D figure, with the original sound. Works with or without a GPU. Version 1.4.0.

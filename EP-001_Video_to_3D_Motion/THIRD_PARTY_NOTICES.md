@@ -15,3 +15,5 @@ The notebooks download the parts below from their official sources when you run 
 | moderngl, glcontext, esbuild | 5.13.0, 3.3.0, 0.25.0 | MIT | No |
 
 The MOV2RIG demo robot is not used: its artwork is not licensed for reuse. The MOV2RIG Blender adapter (GPL) is not used.
+
+Cartoon character pictures in the lessons are made with AI (Google image generation) for AnergyPanda. They are not covered by the MIT licence.

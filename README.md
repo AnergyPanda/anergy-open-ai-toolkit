@@ -1,5 +1,7 @@
 # Anergy Open AI Toolkit
 
+![Eight AnergyPanda cartoon characters in a row](pictures/characters.jpg)
+
 Free AI tools for learning and making things. Each tool runs in **your own Google Colab**, so no file is sent to us.
 
 免費 AI 學習工具，在你自己的 Google Colab 執行，我們不會收到你的檔案。<br>
@@ -28,5 +30,7 @@ Read the guide: [English](EP-001_Video_to_3D_Motion/README.md) · [繁體中文]
 ## Licence
 
 Our own code, figure, sample video, sample sound and lessons: [MIT](LICENSE), (c) 2026 Anergy Academy. Other parts keep their own licences: see the [notices](EP-001_Video_to_3D_Motion/THIRD_PARTY_NOTICES.md). Motion capture is by [MOV2RIG](https://github.com/dextune/mov2rig) (DEXTUNE, MIT).
+
+Character pictures: made with AI (Google image generation) for AnergyPanda. They are not covered by the MIT licence.
 
 [Anergy Academy](https://www.anergyacademy.com/) is the education and training brand of [Panda Ocean](https://www.pandaocean.com/).

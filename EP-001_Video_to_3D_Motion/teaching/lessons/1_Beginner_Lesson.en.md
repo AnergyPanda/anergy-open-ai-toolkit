@@ -9,6 +9,10 @@ For anyone from about age 12. No coding. Time: about 60 minutes.
 
 ![Original video, body points, 3D figure](../pictures/three_steps.jpg)
 
+![Cartoon science professor in a white coat](../pictures/professor.jpg)
+
+*Your guide, the Science Professor. Picture made with AI.*
+
 ## 1. What is AI motion capture?
 
 Motion capture records how a person moves, not how they look. Film studios use special suits and many cameras. AI motion capture uses one ordinary video. The computer looks at the picture and works out where the body is.
@@ -38,6 +42,10 @@ These rules remove many small mistakes.
 ## 4. How does the 3D figure copy you?
 
 Each part of the figure follows one bone. When your upper arm turns, the figure's upper arm turns by the same angle. The figure does not need your face, your clothes or your name.
+
+![A cartoon panda and fox with drawn bones and joints](../pictures/bones_idea.jpg)
+
+*Idea picture made with AI. It shows bones and joints inside two characters. It is not a result of this tool.*
 
 ## 5. CPU and GPU
 

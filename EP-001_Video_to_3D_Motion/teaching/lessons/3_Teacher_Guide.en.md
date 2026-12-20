@@ -39,6 +39,9 @@
 **E. Use it.** Plan a use: sport, dance, animation or safety training. Say what the tool may not be used for.
 *Look for:* no surveillance, no identification, no medical use.
 
+**F. Draw a character that could move.** On paper, draw a whole body from the front with the arms away from the sides. Mark 17 points, such as shoulders, elbows, hips and knees.
+*Look for:* joints where the body really bends. Ask why arms that touch the body make the job harder.
+
 ## Marking guide
 
 | | Beginning | Good | Excellent |

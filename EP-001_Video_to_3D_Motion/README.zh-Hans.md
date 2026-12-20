@@ -17,7 +17,7 @@
 ## 使用方法
 
 1. 用自己的 Google 账户，在 Google Colab 打开 QuickStart Notebook。如果你只有文件，请打开 https://colab.research.google.com ，再选 **Upload notebook**。
-2. 按 **Run**。第一次使用示范视频，并需要约 1 分钟安装。
+2. 按 **Run**。第一次使用示范视频，并需要约 1 分钟安装。Google 会先提示这个 Notebook 并非由 Google 编写，这是 GitHub Notebook 的正常提示，请选 **Run anyway**（仍要运行）。
 3. 按预览下面的**“播放”**。
 4. 把 **video_source** 改为*我的视频*，再运行一次，选择文件。
 5. 按**“下载结果”**，然后解压缩 ZIP。

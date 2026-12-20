@@ -17,7 +17,7 @@ Version 1.4.0. The tool runs in your own Google Colab. Anergy Academy receives n
 ## Use it
 
 1. Open a QuickStart notebook in Google Colab with your own Google account. If you have the file only, open https://colab.research.google.com and choose **Upload notebook**.
-2. Press **Run**. The first run uses our sample video and needs about 1 minute to install.
+2. Press **Run**. The first run uses our sample video and needs about 1 minute to install. Google first shows "This notebook was not authored by Google". This is normal for notebooks from GitHub. Choose **Run anyway**.
 3. Press **Play** under the preview.
 4. Set **video_source** to *My own video*. Run again and choose your file.
 5. Press **Download results** and unpack the ZIP.
